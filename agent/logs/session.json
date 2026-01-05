@@ -1,0 +1,187 @@
+[
+  {
+    "step": "Homepage",
+    "observation": {
+      "title": "LuxuryIndi",
+      "url": "https://luxuryindi.com/",
+      "forms": 3,
+      "visibleInputs": 1,
+      "links": 17
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Link Discovery",
+    "observation": {
+      "count": 10
+    },
+    "decision": "Explore unique pages",
+    "action": "collectLinks",
+    "result": "Links collected",
+    "insight": "Unique navigation targets identified",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 1",
+    "observation": {
+      "title": "LuxuryIndi",
+      "url": "https://luxuryindi.com/",
+      "forms": 3,
+      "visibleInputs": 1,
+      "links": 17
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 2",
+    "observation": {
+      "title": "Products – LuxuryIndi",
+      "url": "https://luxuryindi.com/collections/all",
+      "forms": 5,
+      "visibleInputs": 1,
+      "links": 16
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 3",
+    "observation": {
+      "title": "CONTACT US – LuxuryIndi",
+      "url": "https://luxuryindi.com/pages/contact",
+      "forms": 4,
+      "visibleInputs": 4,
+      "links": 15
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 4",
+    "observation": {
+      "title": "Your Shopping Cart – LuxuryIndi",
+      "url": "https://luxuryindi.com/cart",
+      "forms": 4,
+      "visibleInputs": 1,
+      "links": 17
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 5",
+    "observation": {
+      "title": "Portable Mini Sealing Machine 2 in 1 USB Rechargeable Magnetic Bag Sea – LuxuryIndi",
+      "url": "https://luxuryindi.com/products/portable-mini-sealing-machine-2-in-1-usb-rechargeable-magnetic-bag-sealer-heat-seal-with-cutter",
+      "forms": 5,
+      "visibleInputs": 1,
+      "links": 17
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit blocked",
+    "insight": "Submit disabled",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 6",
+    "observation": {
+      "title": "Privacy policy – LuxuryIndi",
+      "url": "https://luxuryindi.com/policies/privacy-policy",
+      "forms": 3,
+      "visibleInputs": 1,
+      "links": 17
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 7",
+    "observation": {
+      "title": "Refund policy – LuxuryIndi",
+      "url": "https://luxuryindi.com/policies/refund-policy",
+      "forms": 3,
+      "visibleInputs": 1,
+      "links": 17
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 8",
+    "observation": {
+      "title": "Terms of service – LuxuryIndi",
+      "url": "https://luxuryindi.com/policies/terms-of-service",
+      "forms": 3,
+      "visibleInputs": 1,
+      "links": 16
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 9",
+    "observation": {
+      "title": "Shipping policy – LuxuryIndi",
+      "url": "https://luxuryindi.com/policies/shipping-policy",
+      "forms": 3,
+      "visibleInputs": 1,
+      "links": 15
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Navigation Page 10",
+    "observation": {
+      "title": "Contact information – LuxuryIndi",
+      "url": "https://luxuryindi.com/policies/contact-information",
+      "forms": 3,
+      "visibleInputs": 1,
+      "links": 15
+    },
+    "decision": "Test form",
+    "action": "testForms",
+    "result": "Submit attempted",
+    "insight": "Page evaluated",
+    "status": "Running"
+  },
+  {
+    "step": "Completed",
+    "observation": "Agent finished exploration",
+    "decision": "Stop",
+    "action": "None",
+    "result": "Done",
+    "insight": "Homepage + navigation pages tested",
+    "status": "Completed"
+  }
+]
